@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  color: #222222;
+  background-color: #FFFFFF;
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  padding-left: 40px;
+  padding-right: 40px;
+  background-color: #304D3C;
+}
+
+.nav-wrapper a {
+  color: #FFFFFF;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.nav-wrapper a:hover {
+  color: #DDDDD5;
+}
+
+.nav-info {
+  color: #FFFFFF;
+  font-size: 1.125rem;
+}
+
+.nav-empty {
+  width: 120px;
+}
+
+.card {
+  height: calc(100vh - 120px);
+  padding-top: 25px;
+  padding-bottom: 25px;
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.card-title {
+  font-size: 2.5rem;
+  color: #304D3C;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.text {
+  width: 55%;
+}
+
+.text li,
+.half li {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.visual {
+  width: 40%;
+  text-align: center;
+}
+
+.visual img {
+  max-width: 100%;
+  border: 1px solid #DDDDD5;
+}
+
+.img-tall {
+  height: 50vh;
+}
+
+.img-wide {
+  width: 100%;
+}
+
+.img-code {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.text-small {
+  width: 40%;
+}
+
+.visual-big {
+  width: 55%;
+}
+
+.half {
+  width: 48%;
+}
+
+.half img {
+  max-width: 100%;
+}
+
+.images-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.caption {
+  font-size: 1.125rem;
+  color: #555555;
+  margin-top: 8px;
+}
+
+.cover {
+  text-align: center;
+}
+
+.cover-group {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-top: 8vh;
+}
+
+.cover-title {
+  font-size: 4rem;
+  color: #304D3C;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.cover-subtitle {
+  font-size: 1.5rem;
+}
+
+.cover-members {
+  font-size: 1.125rem;
+  color: #555555;
+  margin-top: 40px;
+}
+
+.palette {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.swatch {
+  width: 23%;
+}
+
+.color {
+  height: 60px;
+  border: 1px solid #CCCCCC;
+}
+
+.color-name {
+  font-size: 1.125rem;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.dark-green {
+  background-color: #304D3C;
+}
+
+.green {
+  background-color: #2E7D32;
+}
+
+.light-grey {
+  background-color: #F2F2F2;
+}
+
+.error-red {
+  background-color: #FBECE8;
+}
